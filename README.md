@@ -8,6 +8,8 @@ modern lighting, HD textures and models, new effects, water and weather - with *
 
 One small file (0.3 MB). Run it and it does the rest.
 
+**Source code:** [ZeroHourRemastered-Engine](https://github.com/DoMiNaToRuk2/ZeroHourRemastered-Engine) - the full game code, open for anyone to check.
+
 ## How to install
 
 1. **Download** the setup above and run it.
