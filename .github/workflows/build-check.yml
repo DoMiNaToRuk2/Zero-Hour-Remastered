@@ -2,6 +2,7 @@ name: Build the setup on a clean computer and compare
 on:
   push:
     branches: [build-check]
+    paths-ignore: [.github/workflows/**]
 permissions:
   contents: read
 jobs:
