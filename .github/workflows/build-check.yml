@@ -1,0 +1,29 @@
+name: Build the setup on a clean computer and compare
+on:
+  push:
+    branches: [build-check]
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-2022, windows-2025]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compiler on this computer
+        shell: pwsh
+        run: |
+          $c = "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
+          (Get-Item $c).VersionInfo.FileVersion; (Get-AuthenticodeSignature $c).Status
+      - name: Build the setup from the source
+        shell: cmd
+        run: installer\build.cmd
+      - name: Download the public setup
+        shell: pwsh
+        run: Invoke-WebRequest https://github.com/DoMiNaToRuk2/Zero-Hour-Remastered/releases/download/v1.0.7/ZeroHourRemastered-Setup.exe -OutFile public.bin
+      - name: Compare
+        shell: pwsh
+        run: python compare.py public.bin installer\bin\ZeroHourRemastered-Setup.exe
