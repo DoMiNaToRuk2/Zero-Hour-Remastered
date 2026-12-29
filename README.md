@@ -4,24 +4,28 @@
 An unofficial, fan-made remaster for *Command & Conquer Generals: Zero Hour*: a new 64-bit DirectX 11 engine,
 modern lighting, HD textures and models, new effects, water and weather - with **the same gameplay as Generals Online**.
 
-## [⬇ Download ZeroHourRemastered-Setup.exe](https://github.com/DoMiNaToRuk2/Zero-Hour-Remastered/releases/latest/download/ZeroHourRemastered-Setup.exe)
+## [⬇ Download ZeroHourRemasteredLauncher.exe](https://github.com/DoMiNaToRuk2/Zero-Hour-Remastered/releases/latest/download/ZeroHourRemasteredLauncher.exe)
 
-One small file (0.3 MB). Run it and it does the rest.
+One small file (2.7 MB). Start it: it installs the game, and then it is your launcher.
 
 **Source code:** [ZeroHourRemastered-Engine](https://github.com/DoMiNaToRuk2/ZeroHourRemastered-Engine) - the full game code, open for anyone to check.
 
 ## How to install
 
-1. **Download** the setup above and run it.
+1. **Download** the launcher above and start it.
 2. If Windows says **"Windows protected your PC"**, click **More info**, then **Run anyway**.
-   (The setup isn't signed with a paid certificate; it's safe.)
-3. The setup **finds your Zero Hour by itself** (Steam, EA app, Origin, The First Decade or CD). Click **Next**.
+   (The program isn't signed with a paid certificate; it's safe.)
+   Some antivirus programs may also wrongly warn about new, unsigned programs, or remove them. Download only from this
+   page, and if that happens, ask at [commandcenter.uk/f/support](https://commandcenter.uk/f/support).
+3. It **finds your Zero Hour by itself** (Steam, EA app, Origin, The First Decade or CD). Click **Next**.
 4. Click **Install**. It downloads the game files (about 3.7 GB) with one progress bar, checks every file, and
-   installs. If your internet drops or you close it, run it again and it carries on where it stopped.
-5. Start **Zero Hour Remastered** from the new desktop shortcut. The launcher keeps the game **up to date
-   automatically**.
+   installs. If your internet drops or you close it, start it again and it carries on where it stopped.
+5. Click **Open** to play. Next time, use the new **Zero Hour Remastered** icon on your desktop. The launcher keeps the
+   game **up to date automatically**.
 
-**Your current game is never touched.** The setup only *reads* your Zero Hour and builds a separate new folder.
+**Already playing it?** There is nothing to do: your launcher updates itself, and your settings and saves stay.
+
+**Your current game is never touched.** The install only *reads* your Zero Hour and builds a separate new folder.
 Steam, the EA app and **Generals Online keep working exactly as before** - no backup needed. Uninstall removes only
 the Remastered folder.
 
@@ -58,8 +62,8 @@ Every new feature can be switched off in the launcher.
 
 ## Help
 
-Something not working? Open an [issue](https://github.com/DoMiNaToRuk2/Zero-Hour-Remastered/issues) and tell us what
-happened. The full guide, including troubleshooting, comes with the game (`INSTALL.txt`).
+Something not working? Ask at [commandcenter.uk/f/support](https://commandcenter.uk/f/support) and tell us what happened
+(a picture of the window helps), or open an [issue](https://github.com/DoMiNaToRuk2/Zero-Hour-Remastered/issues) here. The full guide, including troubleshooting, comes with the game (`INSTALL.txt`).
 
 ## Credits and licence
 
@@ -67,7 +71,7 @@ happened. The full guide, including troubleshooting, comes with the game (`INSTA
 - Brutal AI based on Advanced AI Mod by Lion & r42, improved by AEI.
 - The game code is released by Electronic Arts under the **GNU GPL v3 with additional terms**. The full source of
   every release is attached to that release (the `-source.zip` and `-thirdparty-source.zip` files).
-- No original game files are included: the setup copies them from your own legal copy.
+- No original game files are included: the launcher copies them from your own legal copy.
 
 *Zero Hour Remastered is an unofficial, modified version of the game. It is not affiliated with, endorsed or
 sponsored by Electronic Arts Inc. "Command & Conquer" and "Generals" are trademarks of Electronic Arts Inc.*
