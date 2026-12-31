@@ -13,8 +13,8 @@ jobs:
       REPO: ${{ github.repository }}
       SHA: 73dd46f0113e8a748feb236b781026d453302d00a7619c9c571ebc28dbf3fff9
     steps:
-      - name: Take the public 1.0.7 setup, check it, attach the same file to 1.0.9
+      - name: Take the public 1.0.7 setup, check it, attach the same file to 1.1.0
         run: |
           gh release download v1.0.7 -R "$REPO" -p ZeroHourRemastered-Setup.exe
           echo "$SHA  ZeroHourRemastered-Setup.exe" | sha256sum -c
-          gh release upload v1.0.9 ZeroHourRemastered-Setup.exe -R "$REPO"
+          gh release upload v1.1.0 ZeroHourRemastered-Setup.exe -R "$REPO"
